@@ -6,7 +6,7 @@ minutes: 5
 standfirst: "Every dry summer, each side of the canal knew the other was taking the water."
 image: /assets/the-old-channel.jpg
 image_alt: "Two farmers face each other across a low irrigation canal at dawn, stones piled across the water between them."
-date: 2026-12-20
+date: 2026-12-14
 slug: the-old-channel
 ---
 
